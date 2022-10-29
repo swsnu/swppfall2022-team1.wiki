@@ -36,7 +36,7 @@
 
 ### **View**
 
-피그마 링크: [[https://www.figma.com/file/HwWkjxweWR4CW0226uXNFW/우동-(Udong)?node-id=0%3A1](https://www.figma.com/file/HwWkjxweWR4CW0226uXNFW/%EC%9A%B0%EB%8F%99-(Udong)?node-id=0%3A1)](https://www.figma.com/file/HwWkjxweWR4CW0226uXNFW/%EC%9A%B0%EB%8F%99-(Udong)?node-id=0%3A1)
+피그마 링크: https://www.figma.com/file/HwWkjxweWR4CW0226uXNFW/우동-(Udong)?node-id=0%3A1
 
 ![Screen%20Shot%202022-10-29%20at%203 48 59%20PM](https://user-images.githubusercontent.com/69137622/198822006-ede2b4bd-aa74-4584-a6a6-b458bd4f11de.png)
 
