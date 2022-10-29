@@ -16,19 +16,19 @@
 
 ## MVC
 
-![%E1%84%8C%E1%85%A6%E1%84%86%E1%85%A9%E1%86%A8%20%E1%84%8B%E1%85%A5%E1%86%B9%E1%84%82%E1%85%B3%E1%86%AB%20%E1%84%83%E1%85%A1%E1%84%8B%E1%85%B5%E1%84%8B%E1%85%A5%E1%84%80%E1%85%B3%E1%84%85%E1%85%A2%E1%86%B7.drawio%20(3).png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/781448a7-b369-4176-8ed0-280a1fb079f2/E1848CE185A6E18486E185A9E186A820E1848BE185A5E186B9E18482E185B3E186AB20E18483E185A1E1848BE185B5E1848BE185A5E18480E185B3E18485E185A2E186B7.drawio20(3).png)
+![%E1%84%8C%E1%85%A6%E1%84%86%E1%85%A9%E1%86%A8%20%E1%84%8B%E1%85%A5%E1%86%B9%E1%84%82%E1%85%B3%E1%86%AB%20%E1%84%83%E1%85%A1%E1%84%8B%E1%85%B5%E1%84%8B%E1%85%A5%E1%84%80%E1%85%B3%E1%84%85%E1%85%A2%E1%86%B7 drawio%20(3)](https://user-images.githubusercontent.com/69137622/198821963-b145cb8b-a516-4e43-a110-c267d01d19e7.png)
 
 ---
 
 ## Backend E-R Model
 
-![%EC%A0%9C%EB%AA%A9%20%EC%97%86%EB%8A%94%20%EB%8B%A4%EC%9D%B4%EC%96%B4%EA%B7%B8%EB%9E%A8.drawio%20(2).png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/572651cf-441c-4364-b7f4-63b9113c7021/ECA09CEBAAA920EC9786EB8A9420EB8BA4EC9DB4EC96B4EAB7B8EB9EA8.drawio20(2).png)
+![%EC%A0%9C%EB%AA%A9%20%EC%97%86%EB%8A%94%20%EB%8B%A4%EC%9D%B4%EC%96%B4%EA%B7%B8%EB%9E%A8 drawio%20(2)](https://user-images.githubusercontent.com/69137622/198821977-b68e00e2-fbe6-4a50-9dd4-2c711de1755e.png)
 
 ---
 
 ## Backend Schema
 
-![Udong.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/78d4cd68-c2e7-4310-bb6b-86d44f2ddf4d/Udong.png)
+![Udong](https://user-images.githubusercontent.com/69137622/198821988-6c7f2607-6b75-48a5-aa4f-2b8dbafae033.png)
 
 ---
 
@@ -38,37 +38,8 @@
 
 피그마 링크: [[https://www.figma.com/file/HwWkjxweWR4CW0226uXNFW/우동-(Udong)?node-id=0%3A1](https://www.figma.com/file/HwWkjxweWR4CW0226uXNFW/%EC%9A%B0%EB%8F%99-(Udong)?node-id=0%3A1)](https://www.figma.com/file/HwWkjxweWR4CW0226uXNFW/%EC%9A%B0%EB%8F%99-(Udong)?node-id=0%3A1)
 
-<aside>
-🔍 Zoomed OUT
+![Screen%20Shot%202022-10-29%20at%203 48 59%20PM](https://user-images.githubusercontent.com/69137622/198822006-ede2b4bd-aa74-4584-a6a6-b458bd4f11de.png)
 
-</aside>
-
-![Screen Shot 2022-10-29 at 3.48.59 PM.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/0d10fafb-9ac4-45ff-aa4c-a1ab71811de9/Screen_Shot_2022-10-29_at_3.48.59_PM.png)
-
-<aside>
-🔎 Zoomed IN
-
-</aside>
-
-![Screen Shot 2022-10-29 at 3.54.36 PM.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/a85e5517-ad65-4415-9487-2627065f6e6e/Screen_Shot_2022-10-29_at_3.54.36_PM.png)
-
-![Screen Shot 2022-10-29 at 3.54.44 PM.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/19997914-b0c6-427b-b6ee-e388e44500fe/Screen_Shot_2022-10-29_at_3.54.44_PM.png)
-
-![Screen Shot 2022-10-29 at 3.59.28 PM.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/017a9f2b-7a49-4895-82ff-bc822717c35d/Screen_Shot_2022-10-29_at_3.59.28_PM.png)
-
-![Screen Shot 2022-10-29 at 3.59.46 PM.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/cd10a889-9eed-438e-b14c-39fbea5514b2/Screen_Shot_2022-10-29_at_3.59.46_PM.png)
-
-![Screen Shot 2022-10-29 at 4.00.11 PM.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/6b8e41ea-5907-4180-9f07-6195591c7999/Screen_Shot_2022-10-29_at_4.00.11_PM.png)
-
-![Screen Shot 2022-10-29 at 4.00.19 PM.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/59a4492a-7ba2-44db-b348-f71a98372e33/Screen_Shot_2022-10-29_at_4.00.19_PM.png)
-
-![Screen Shot 2022-10-29 at 4.01.59 PM.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/80b2d321-0190-4ec9-b7ee-49aa564e39fe/Screen_Shot_2022-10-29_at_4.01.59_PM.png)
-
-![Screen Shot 2022-10-29 at 4.02.06 PM.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/c2287cd4-09cf-47d4-be0c-212c5786d874/Screen_Shot_2022-10-29_at_4.02.06_PM.png)
-
-![Screen Shot 2022-10-29 at 4.02.16 PM.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/65e6a756-4e86-48c0-8df5-12105d739939/Screen_Shot_2022-10-29_at_4.02.16_PM.png)
-
-![Screen Shot 2022-10-29 at 4.02.22 PM.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/76e1b8f5-0309-43aa-9b17-aa111a0d0d8c/Screen_Shot_2022-10-29_at_4.02.22_PM.png)
 
 ### **************************Page Description**************************
 
@@ -254,13 +225,13 @@
 
 ******************Components******************
 
-![IMG_0378.jpg](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/f6fec476-8395-4c2f-9593-9ad08c733a76/IMG_0378.jpg)
+![IMG_0378](https://user-images.githubusercontent.com/69137622/198822034-39cb0ded-0787-4b32-b9fc-13fcea3d3619.jpg)
 
-![IMG_0379.jpg](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/f90c73ff-9383-4984-9cc0-3b9d32b41bcf/IMG_0379.jpg)
+![IMG_0379](https://user-images.githubusercontent.com/69137622/198822038-a4e17291-222c-424c-88cb-d466751cffec.jpg)
 
 ****************Services****************
 
-![IMG_0381.jpg](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/58a01122-78b9-4768-bbb6-0733f9ba2a3e/IMG_0381.jpg)
+![IMG_0381](https://user-images.githubusercontent.com/69137622/198822043-77d71a3b-f9c8-4015-9406-8f22b2022dd6.jpg)
 
 ---
 
@@ -475,23 +446,22 @@
 
 ## Frontend Relations
 
-![IMG_0382.JPG](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/5b37412a-6b70-4582-addb-a7a952e2f754/IMG_0382.jpg)
+![IMG_0382 JPG](https://user-images.githubusercontent.com/69137622/198822084-4c4c966b-c797-4eff-b76a-cfd544904907.jpg)
 
 ---
 
 ## Backend Design
 
-![Screen Shot 2022-10-29 at 4.14.47 PM.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/f646c1a5-9651-41e2-bea3-c1c623499d01/Screen_Shot_2022-10-29_at_4.14.47_PM.png)
-
-![Screen Shot 2022-10-29 at 4.14.55 PM.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/309b747c-1903-4608-b6c7-068044be0754/Screen_Shot_2022-10-29_at_4.14.55_PM.png)
+<img width="1292" alt="Screen%20Shot%202022-10-29%20at%204 14 47%20PM" src="https://user-images.githubusercontent.com/69137622/198822108-1b43f4fa-c2ae-4b3d-8d15-16e809318781.png">
+<img width="1291" alt="Screen%20Shot%202022-10-29%20at%204 14 55%20PM" src="https://user-images.githubusercontent.com/69137622/198822109-6439aa28-9ba9-407f-8b0c-34b00d4cad5f.png">
 
 ---
 
 # Implementation Plan
 
-![Untitled.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/026ab1e0-570e-4c2f-b296-7ad34042bd35/Untitled.png)
+![Untitled](https://user-images.githubusercontent.com/69137622/198822123-58c809f2-0b2c-4856-ad66-0fd5eebb6c68.png)
 
-![Screen Shot 2022-10-29 at 4.19.08 PM.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/b95b16e0-5454-47ec-acad-fee812dd0d42/Screen_Shot_2022-10-29_at_4.19.08_PM.png)
+![Screen%20Shot%202022-10-29%20at%204 19 08%20PM](https://user-images.githubusercontent.com/69137622/198822135-94c115a5-2dc5-4563-b147-f5f1fbf43305.png)
 
 ---
 
