@@ -20,6 +20,12 @@ Before going into this section, we would like to address common characteristics 
 
 ***
 
+# User Interface Requirements
+![image](https://user-images.githubusercontent.com/66158942/199981337-1edfafcc-f62f-4f11-9d07-cb25a4c87d45.png)
+![image](https://user-images.githubusercontent.com/66158942/199981357-1610efd6-1322-49d9-9e1f-2f3c03c6584c.png)
+
+***
+
 # User Stories
 ## Sign up
 ### Feature
@@ -721,7 +727,3 @@ User who wishes to delete a school club
    * Test whether all posts have been deleted
    * Test whether the school club’s page cannot be accessed
    * Test whether the school club is removed from all members’ school club list
-
-# User Interface Requirements
-![image](https://user-images.githubusercontent.com/66158942/199981337-1edfafcc-f62f-4f11-9d07-cb25a4c87d45.png)
-![image](https://user-images.githubusercontent.com/66158942/199981357-1610efd6-1322-49d9-9e1f-2f3c03c6584c.png)
