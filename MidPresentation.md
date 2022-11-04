@@ -17,6 +17,7 @@ We give a brief explanation of our service and convince the audience why our ser
 
 ### Service Demonstration (4 min)
 We simulate the user flow from the perspective of a user with an admin role.
+
 **Steps**
 1. Introduce home page
    1. Feed
